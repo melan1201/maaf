@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+}
+
+#landing {
+    width: 100%;
+    height: 100vh;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    text-align: center;
+    transition: 1s;
+}
+
+#landing h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 5rem;
+    color: #111;
+}
+
+.mail {
+    font-size: 80px;
+    margin: 20px 0;
+    animation: float 2.5s ease-in-out infinite;
+}
+
+#landing p {
+    font-family: 'Caveat', cursive;
+    font-size: 1.8rem;
+    color: #777;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+#letter {
+    position: absolute;
+    inset: 0;
+    background: #c51f37;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+    padding: 60px 25px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s;
+}
+
+#letter.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.extra-photo {
+    position: absolute;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+    opacity: .9;
+}
+
+.photo1 {
+    width: 120px;
+    height: 140px;
+    top: 50px;
+    left: 25px;
+    transform: rotate(-12deg);
+}
+
+.photo2 {
+    width: 100px;
+    height: 130px;
+    top: 120px;
+    right: 30px;
+    transform: rotate(10deg);
+}
+
+.photo3 {
+    width: 130px;
+    height: 110px;
+    top: 400px;
+    left: 40px;
+    transform: rotate(-8deg);
+}
+
+.photo4 {
+    width: 120px;
+    height: 140px;
+    top: 550px;
+    right: 40px;
+    transform: rotate(8deg);
+}
+
+.photo5 {
+    width: 120px;
+    height: 140px;
+    top: 650px;
+    left: 40px;
+    transform: rotate(-10deg);
+}
+
+.photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+}
+
+.name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.message {
+    max-width: 650px;
+    text-align: left;
+    font-family: 'Caveat', cursive;
+    font-size: 1.2rem;
+    line-height: 1.25;
+    position: relative;
+    z-index: 10;
+    padding-bottom: 80px;
+}
